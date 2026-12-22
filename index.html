@@ -8,7 +8,31 @@
   <meta name="apple-mobile-web-app-title" content="CandleCraft Pro" />
   <meta name="theme-color" content="#140f0c" />
   <title>CandleCraft Pro — Nocturne Ember Edition</title>
-  <link rel="apple-touch-icon" href="icon.png">
+  <link id="appIcon" rel="apple-touch-icon" href="">
+<script>
+  (function(){
+    const c = document.createElement('canvas');
+    c.width = 180; c.height = 180;
+    const ctx = c.getContext('2d');
+    ctx.fillStyle = '#1c130d';
+    ctx.fillRect(0, 0, 180, 180);
+    const g = ctx.createRadialGradient(90, 80, 10, 90, 80, 75);
+    g.addColorStop(0, 'rgba(245, 158, 11, 0.45)');
+    g.addColorStop(1, 'rgba(28, 19, 13, 0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 180, 180);
+    ctx.fillStyle = '#92400e';
+    ctx.beginPath(); ctx.roundRect(56, 86, 68, 66, 12); ctx.fill();
+    ctx.strokeStyle = '#e8b86d'; ctx.lineWidth = 2.5; ctx.stroke();
+    ctx.fillStyle = '#fde68a';
+    ctx.beginPath(); ctx.ellipse(90, 88, 30, 7, 0, 0, Math.PI*2); ctx.fill();
+    ctx.fillStyle = '#f59e0b';
+    ctx.beginPath(); ctx.moveTo(90, 34); ctx.bezierCurveTo(74, 56, 76, 74, 90, 80); ctx.bezierCurveTo(104, 74, 106, 56, 90, 34); ctx.fill();
+    ctx.fillStyle = '#fef3c7';
+    ctx.beginPath(); ctx.moveTo(90, 48); ctx.bezierCurveTo(83, 60, 84, 70, 90, 74); ctx.bezierCurveTo(96, 70, 97, 60, 90, 48); ctx.fill();
+    document.getElementById('appIcon').href = c.toDataURL('image/png');
+  })();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
